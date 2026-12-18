@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tari Holiday Starter — Nigeria</title>
+<meta name="description" content="A free beginner checklist for Tari (XTM): learn safely, copy your public address carefully, and join the community. No wallet connection, no spending, no tracking.">
+<style>
+:root{color-scheme:dark;--bg:#10131a;--card:#1a1f2b;--ink:#f4f6fb;--muted:#b8c0d4;--accent:#7ee2a8;--accent2:#ffd166;--line:#30384d}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 20% -10%,#234,#10131a);color:var(--ink);line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 18px 56px}.hero{padding:28px 0 8px}.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--accent);font-size:.9rem}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.05;margin:14px 0 10px}.lead{font-size:1.15rem;color:var(--muted);max-width:42rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:22px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+h2{margin:0 0 10px;font-size:1.25rem}label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;cursor:pointer}input[type=checkbox]{width:20px;height:20px;margin-top:2px;accent-color:#2fbf71}
+input[type=text],textarea{width:100%;background:#0d1017;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:11px;font:inherit}textarea{min-height:92px;resize:vertical}
+button,a.btn{display:inline-block;background:var(--accent);color:#062012;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;text-decoration:none;margin:8px 8px 0 0}
+a.btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}.small{color:var(--muted);font-size:.94rem}.warn{border-left:4px solid var(--accent2);padding-left:12px}.count{font-size:1.6rem;font-weight:800;color:var(--accent2)}footer{color:var(--muted);border-top:1px solid var(--line);margin-top:28px;padding-top:16px}a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<span class="tag">🎄 Tari Holiday Builder Contest entry</span>
+<h1>Tari Holiday Starter</h1>
+<p class="lead">A simple, free first step into Tari (XTM), made by Peter in Nigeria for other beginners. No wahala: no wallet connection, nothing to buy, and no tracking.</p>
+<p class="small">This is an independent community project, not an official Tari page. Always confirm links on official Tari channels.</p>
+<a class="btn" href="https://www.tari.com/" target="_blank" rel="noopener">Visit Tari</a>
+<a class="btn alt" href="https://community.tari.com/t/holiday-contest-user-showcase/887" target="_blank" rel="noopener">Holiday Contest</a>
+</section>
+
+<div class="grid">
+<section class="card" aria-labelledby="checklist">
+<h2 id="checklist">✅ Beginner checklist</h2>
+<p class="small">Ticks are saved only in this browser.</p>
+<label><input type="checkbox" data-save="learn"> <span>Read what Tari and XTM are on the official site.</span></label>
+<label><input type="checkbox" data-save="wallet"> <span>Get a wallet only from an official Tari link.</span></label>
+<label><input type="checkbox" data-save="backup"> <span>Back up recovery words offline. Never type them into a website.</span></label>
+<label><input type="checkbox" data-save="address"> <span>Copy my public XTM address and check the first and last characters.</span></label>
+<label><input type="checkbox" data-save="community"> <span>Say hello in the Tari community and ask one question.</span></label>
+<p id="progress" class="small" aria-live="polite"></p>
+</section>
+
+<section class="card" aria-labelledby="countdown">
+<h2 id="countdown">⏳ Contest countdown</h2>
+<p>The Holiday Builder Contest runs until 00:00 UTC on February 1.</p>
+<p class="count" id="timer">Loading…</p>
+<p class="small">Prizes listed by Tari: 1,000,000 XTM, 500,000 XTM and 250,000 XTM for the top three projects.</p>
+</section>
+</div>
+
+<section class="card" aria-labelledby="address-check">
+<h2 id="address-check">🔎 Public-address sanity check</h2>
+<p>Paste a <strong>public</strong> XTM address to catch obvious copy mistakes — spaces, missing characters, or strange symbols. This runs locally: the address is never sent or stored.</p>
+<p class="warn"><strong>Never</strong> paste a seed phrase, private key, or password here or anywhere else. This check cannot prove an address is valid; always verify inside your wallet.</p>
+<input id="addr" type="text" autocomplete="off" spellcheck="false" placeholder="Paste public XTM address (optional)" aria-label="Public XTM address">
+<button id="check" type="button">Check format</button>
+<button id="copyAddr" type="button">Copy address</button>
+<p id="addrResult" class="small" aria-live="polite"></p>
+</section>
+
+<section class="card" style="margin-top:16px" aria-labelledby="share">
+<h2 id="share">💬 Invite a friend</h2>
+<p>Copy a plain, human message. Send it only to people who would want it — no spam.</p>
+<textarea id="shareText" aria-label="Share message">Hi! I made a free Tari Holiday Starter page from Nigeria — a beginner checklist for learning about Tari (XTM) safely, with no wallet connection and nothing to buy: https://papabear-pixel.github.io/tari-holiday-starter/</textarea>
+<button id="copyShare" type="button">Copy message</button>
+<p id="shareResult" class="small" aria-live="polite"></p>
+</section>
+
+<footer>Made with care by Peter C. Maduneme (PapaBear-pixel), Nigeria. Open source under the MIT License. Feedback and improvements are welcome on GitHub.</footer>
+</main>
+<script>
+const boxes=[...document.querySelectorAll('[data-save]')];
+function progress(){const done=boxes.filter(b=>b.checked).length;document.getElementById('progress').textContent=done+' of '+boxes.length+' steps done.';}
+boxes.forEach(b=>{b.checked=localStorage.getItem('ths-'+b.dataset.save)==='1';b.addEventListener('change',()=>{localStorage.setItem('ths-'+b.dataset.save,b.checked?'1':'0');progress();});});progress();
+function tick(){const end=new Date(Date.UTC(2027,1,1,0,0,0));const ms=end-Date.now();const el=document.getElementById('timer');if(ms<=0){el.textContent='Contest period has ended.';return;}const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60;el.textContent=d+'d '+h+'h '+m+'m left';}tick();setInterval(tick,60000);
+async function copyText(text,el,ok){try{await navigator.clipboard.writeText(text);el.textContent=ok;}catch(e){el.textContent='Copy failed — select the text and copy it manually.';}}
+document.getElementById('check').onclick=()=>{const v=document.getElementById('addr').value.trim();const out=document.getElementById('addrResult');if(!v){out.textContent='Paste a public address first.';return;}if(/\s/.test(v)){out.textContent='⚠️ It contains spaces — likely a copy mistake.';return;}if(!/^[A-Za-z0-9_-]+$/.test(v)){out.textContent='⚠️ It contains unusual characters — check it in your wallet.';return;}if(v.length<20){out.textContent='⚠️ That looks too short for a public address — check for missing characters.';return;}out.textContent='✅ No obvious copy mistake: '+v.length+' characters, starting '+v.slice(0,6)+'… and ending …'+v.slice(-6)+'. Still verify it in your wallet before sharing.';};
+document.getElementById('copyAddr').onclick=()=>{const v=document.getElementById('addr').value.trim();const out=document.getElementById('addrResult');if(v)copyText(v,out,'Address copied.');else out.textContent='Paste a public address first.';};
+document.getElementById('copyShare').onclick=()=>copyText(document.getElementById('shareText').value,document.getElementById('shareResult'),'Message copied.');
+</script>
+</body>
+</html>
